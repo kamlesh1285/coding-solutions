@@ -1,0 +1,27 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+int main() {
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr);
+
+    int T;
+    cin >> T;
+
+    while (T--) {
+        int n;
+        cin >> n;
+
+        set<long long> days;
+
+        for (int i = 0; i < n; i++) {
+            long long d;
+            cin >> d;
+            days.insert(d);
+        }
+
+        cout << days.size() << '\n';
+    }
+
+    return 0;
+}
