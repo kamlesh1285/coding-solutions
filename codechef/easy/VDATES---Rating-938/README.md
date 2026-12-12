@@ -56,7 +56,7 @@ Take second dose now
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-10T17:37:40.178Z  
+**Submitted:** 2026-12-12T17:41:45.824Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
