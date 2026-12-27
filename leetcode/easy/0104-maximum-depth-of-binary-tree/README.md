@@ -37,8 +37,8 @@ Output: 2
 
 **Language:** C++  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 22.2 MB (beats 16.12%)  
-**Submitted:** 2026-12-27T18:02:21.093Z  
+**Memory:** 22.2 MB (beats 45.21%)  
+**Submitted:** 2026-12-27T18:04:07.413Z  
 
 ```cpp
 /**
@@ -57,9 +57,7 @@ public:
     int maxDepth(TreeNode* root) {
         
         if(!root) return 0;
-        int maxLeft = maxDepth(root->left);
-        int maxRight = maxDepth(root->right);
-        return max(maxLeft, maxRight) + 1;
+        return 1 + max(maxDepth(root->left), maxDepth(root->right));
     }
 };
 ```
