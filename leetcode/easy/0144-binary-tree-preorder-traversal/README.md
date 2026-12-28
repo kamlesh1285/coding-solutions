@@ -51,8 +51,8 @@ Given the `root` of a binary tree, return *the preorder traversal of its nodes' 
 
 **Language:** C++  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 10.9 MB (beats 61.76%)  
-**Submitted:** 2026-12-27T17:33:55.119Z  
+**Memory:** 10.8 MB (beats 61.74%)  
+**Submitted:** 2026-12-28T04:42:04.437Z  
 
 ```cpp
 /**
